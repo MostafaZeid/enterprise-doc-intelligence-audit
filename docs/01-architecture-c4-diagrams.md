@@ -6,11 +6,11 @@
 flowchart LR
     ERP["Laravel ERP / Invoice Ninja<br/>(Brownfield Host)"] -->|"HMAC-SHA256 Webhook / REST"| GW["FastAPI AI Gateway<br/>(src/gateway/app.py)"]
     UI["Bilingual Executive Lab<br/>(frontend/templates + static)"] -->|"HTTP JSON / File Upload"| GW
-    GW --> A14["Agent #14: PII & Guardrails Gatekeeper<br/>(Presidio Anonymizer + Injection Shield)"]
-    A14 --> A5["Agent #5: Invoice & PO 3-Way Auditor"]
-    A14 --> A6["Agent #6: Contract Risk & Durable HITL"]
-    A14 --> A9["Agent #9: Hybrid RAG Catalog Search"]
-    A14 --> A11["Agent #11: HR/IT Dual-Layer RBAC Helpdesk"]
+    GW --> A14["PII & Injection Gatekeeper: PII & Guardrails Gatekeeper<br/>(Presidio Anonymizer + Injection Shield)"]
+    A14 --> A5["Invoice & PO 3-Way Auditor: Invoice & PO 3-Way Auditor"]
+    A14 --> A6["Contract Risk & HITL Reviewer: Contract Risk & Durable HITL"]
+    A14 --> A9["Hybrid Catalog Search: Hybrid RAG Catalog Search"]
+    A14 --> A11["HR & IT Policy Helpdesk: HR/IT Dual-Layer RBAC Helpdesk"]
     A5 & A6 & A9 & A11 --> DB[("PostgreSQL 16 (pgvector + RLS)<br/>or Isolated SQLite Sandbox")]
     A5 & A6 & A9 & A11 --> LLM["Unified LLM Gateway<br/>(Gemini 3.5 Flash / Ollama / Deterministic Fallback)"]
 ```
@@ -21,8 +21,8 @@ flowchart LR
 sequenceDiagram
     participant Host as Laravel ERP / CFO
     participant GW as FastAPI Gateway
-    participant A14 as Agent #14 (PII & Guardrails)
-    participant A5 as Agent #5 (Invoice Auditor)
+    participant A14 as PII & Injection Gatekeeper (PII & Guardrails)
+    participant A5 as Invoice & PO 3-Way Auditor (Invoice Auditor)
     participant DB as Tenant-Isolated ERP DB
 
     Host->>GW: POST /api/v1/invoices/audit (PDF / Mobile Scan)

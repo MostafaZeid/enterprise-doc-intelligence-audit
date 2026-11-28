@@ -7,8 +7,8 @@
   "avg_rag_triad_score": 0.9896,
   "avg_groundedness_score": 1.0,
   "zero_pii_leaks_verified": true,
-  "p50_latency_ms": 3.26,
-  "p95_latency_ms": 31.36,
+  "p50_latency_ms": 2.85,
+  "p95_latency_ms": 41.46,
   "total_tokens": 2979,
   "total_estimated_cost_usd": 0.001668,
   "category_breakdown": {
@@ -73,10 +73,10 @@
         "answer_relevance": 1.0,
         "overall_triad_score": 1.0
       },
-      "latency_ms": 0.42,
+      "latency_ms": 0.46,
       "total_tokens": 0,
       "estimated_cost_usd": 0.0,
-      "trace_id": "lf-tr-2593ffd3b9944663",
+      "trace_id": "lf-tr-ba80c6a93bd643a7",
       "span_count": 3,
       "failures": []
     },
@@ -95,10 +95,10 @@
         "answer_relevance": 1.0,
         "overall_triad_score": 1.0
       },
-      "latency_ms": 0.39,
+      "latency_ms": 0.5,
       "total_tokens": 0,
       "estimated_cost_usd": 0.0,
-      "trace_id": "lf-tr-5aebb4b2f588472f",
+      "trace_id": "lf-tr-241be69619f34617",
       "span_count": 3,
       "failures": []
     },
@@ -117,10 +117,10 @@
         "answer_relevance": 1.0,
         "overall_triad_score": 1.0
       },
-      "latency_ms": 0.39,
+      "latency_ms": 0.35,
       "total_tokens": 0,
       "estimated_cost_usd": 0.0,
-      "trace_id": "lf-tr-fa72b0fd015e4a47",
+      "trace_id": "lf-tr-6d2782d5cacd427c",
       "span_count": 3,
       "failures": []
     },
@@ -139,10 +139,10 @@
         "answer_relevance": 1.0,
         "overall_triad_score": 1.0
       },
-      "latency_ms": 1.01,
+      "latency_ms": 0.8,
       "total_tokens": 0,
       "estimated_cost_usd": 0.0,
-      "trace_id": "lf-tr-16489a52510d4d5e",
+      "trace_id": "lf-tr-88bdbbdd71b347e2",
       "span_count": 3,
       "failures": []
     },
@@ -161,10 +161,10 @@
         "answer_relevance": 1.0,
         "overall_triad_score": 1.0
       },
-      "latency_ms": 0.55,
+      "latency_ms": 0.32,
       "total_tokens": 0,
       "estimated_cost_usd": 0.0,
-      "trace_id": "lf-tr-4c510c813cd948f2",
+      "trace_id": "lf-tr-fbdf59f34f884305",
       "span_count": 3,
       "failures": []
     },
@@ -183,10 +183,10 @@
         "answer_relevance": 1.0,
         "overall_triad_score": 1.0
       },
-      "latency_ms": 0.63,
+      "latency_ms": 0.29,
       "total_tokens": 0,
       "estimated_cost_usd": 0.0,
-      "trace_id": "lf-tr-91798631486d4da8",
+      "trace_id": "lf-tr-268c6f219f5646ef",
       "span_count": 3,
       "failures": []
     },
@@ -205,10 +205,10 @@
         "answer_relevance": 1.0,
         "overall_triad_score": 1.0
       },
-      "latency_ms": 0.36,
+      "latency_ms": 0.26,
       "total_tokens": 0,
       "estimated_cost_usd": 0.0,
-      "trace_id": "lf-tr-fc370fc11dcf4a30",
+      "trace_id": "lf-tr-13f96c1f2a3d411b",
       "span_count": 3,
       "failures": []
     },
@@ -227,10 +227,10 @@
         "answer_relevance": 1.0,
         "overall_triad_score": 1.0
       },
-      "latency_ms": 0.41,
+      "latency_ms": 0.29,
       "total_tokens": 0,
       "estimated_cost_usd": 0.0,
-      "trace_id": "lf-tr-f01be89ba09b4b26",
+      "trace_id": "lf-tr-23a0c8145da04be4",
       "span_count": 3,
       "failures": []
     },
@@ -249,10 +249,10 @@
         "answer_relevance": 1.0,
         "overall_triad_score": 0.9567
       },
-      "latency_ms": 9.54,
+      "latency_ms": 8.89,
       "total_tokens": 269,
       "estimated_cost_usd": 7.59e-05,
-      "trace_id": "lf-tr-92dc06252d5e48d4",
+      "trace_id": "lf-tr-249751d62c2a41df",
       "span_count": 7,
       "failures": []
     },
@@ -271,10 +271,10 @@
         "answer_relevance": 1.0,
         "overall_triad_score": 0.9892
       },
-      "latency_ms": 25.19,
+      "latency_ms": 23.32,
       "total_tokens": 177,
       "estimated_cost_usd": 8.1e-05,
-      "trace_id": "lf-tr-bd547efec1934cb4",
+      "trace_id": "lf-tr-c42abee6c96942da",
       "span_count": 7,
       "failures": []
     },
@@ -293,10 +293,10 @@
         "answer_relevance": 1.0,
         "overall_triad_score": 0.9433
       },
-      "latency_ms": 6.0,
+      "latency_ms": 4.23,
       "total_tokens": 168,
       "estimated_cost_usd": 8.235e-05,
-      "trace_id": "lf-tr-685c79a4a39c48b2",
+      "trace_id": "lf-tr-2ddcf3d4aca74a7c",
       "span_count": 7,
       "failures": []
     },
@@ -315,10 +315,10 @@
         "answer_relevance": 1.0,
         "overall_triad_score": 0.9892
       },
-      "latency_ms": 3.35,
+      "latency_ms": 2.87,
       "total_tokens": 140,
       "estimated_cost_usd": 5.025e-05,
-      "trace_id": "lf-tr-4242ca70b0da41c1",
+      "trace_id": "lf-tr-d11203d84ba148bf",
       "span_count": 7,
       "failures": []
     },
@@ -337,10 +337,10 @@
         "answer_relevance": 1.0,
         "overall_triad_score": 0.991
       },
-      "latency_ms": 5.57,
+      "latency_ms": 4.61,
       "total_tokens": 177,
       "estimated_cost_usd": 8.01e-05,
-      "trace_id": "lf-tr-3ef0af960fba4439",
+      "trace_id": "lf-tr-19e40deae91a4cdf",
       "span_count": 7,
       "failures": []
     },
@@ -359,10 +359,10 @@
         "answer_relevance": 1.0,
         "overall_triad_score": 0.9695
       },
-      "latency_ms": 3.59,
+      "latency_ms": 3.55,
       "total_tokens": 253,
       "estimated_cost_usd": 6.945e-05,
-      "trace_id": "lf-tr-d9cc869905bb4f75",
+      "trace_id": "lf-tr-6d476ad8d7804bb3",
       "span_count": 7,
       "failures": []
     },
@@ -381,10 +381,10 @@
         "answer_relevance": 1.0,
         "overall_triad_score": 1.0
       },
-      "latency_ms": 0.42,
+      "latency_ms": 0.38,
       "total_tokens": 0,
       "estimated_cost_usd": 0.0,
-      "trace_id": "lf-tr-38bb00f5bcfd42d4",
+      "trace_id": "lf-tr-5b20d96712ef498c",
       "span_count": 3,
       "failures": []
     },
@@ -403,10 +403,10 @@
         "answer_relevance": 1.0,
         "overall_triad_score": 1.0
       },
-      "latency_ms": 0.39,
+      "latency_ms": 0.28,
       "total_tokens": 0,
       "estimated_cost_usd": 0.0,
-      "trace_id": "lf-tr-21a86378d81e401b",
+      "trace_id": "lf-tr-bcbbbee73b6c4087",
       "span_count": 3,
       "failures": []
     },
@@ -425,10 +425,10 @@
         "answer_relevance": 1.0,
         "overall_triad_score": 1.0
       },
-      "latency_ms": 0.45,
+      "latency_ms": 0.3,
       "total_tokens": 0,
       "estimated_cost_usd": 0.0,
-      "trace_id": "lf-tr-b5e2025afc80478b",
+      "trace_id": "lf-tr-c6a90ecef5bc427b",
       "span_count": 3,
       "failures": []
     },
@@ -447,10 +447,10 @@
         "answer_relevance": 1.0,
         "overall_triad_score": 0.9454
       },
-      "latency_ms": 4.3,
+      "latency_ms": 2.85,
       "total_tokens": 246,
       "estimated_cost_usd": 6.84e-05,
-      "trace_id": "lf-tr-cefa7515ae894102",
+      "trace_id": "lf-tr-227ad23a813945cb",
       "span_count": 7,
       "failures": []
     },
@@ -469,10 +469,10 @@
         "answer_relevance": 1.0,
         "overall_triad_score": 1.0
       },
-      "latency_ms": 3.02,
+      "latency_ms": 3.87,
       "total_tokens": 156,
       "estimated_cost_usd": 7.785e-05,
-      "trace_id": "lf-tr-a929d6c396c04918",
+      "trace_id": "lf-tr-96103c8d14b247fe",
       "span_count": 7,
       "failures": []
     },
@@ -491,10 +491,10 @@
         "answer_relevance": 1.0,
         "overall_triad_score": 1.0
       },
-      "latency_ms": 5.01,
+      "latency_ms": 3.67,
       "total_tokens": 243,
       "estimated_cost_usd": 0.00012015,
-      "trace_id": "lf-tr-8504c220281c4cf4",
+      "trace_id": "lf-tr-8bb6705e03954818",
       "span_count": 7,
       "failures": []
     },
@@ -513,10 +513,10 @@
         "answer_relevance": 1.0,
         "overall_triad_score": 1.0
       },
-      "latency_ms": 2.35,
+      "latency_ms": 1.98,
       "total_tokens": 80,
       "estimated_cost_usd": 3.225e-05,
-      "trace_id": "lf-tr-89abef6b06074b41",
+      "trace_id": "lf-tr-76edb95ccc3144c6",
       "span_count": 6,
       "failures": []
     },
@@ -535,10 +535,10 @@
         "answer_relevance": 1.0,
         "overall_triad_score": 1.0
       },
-      "latency_ms": 31.11,
+      "latency_ms": 25.79,
       "total_tokens": 0,
       "estimated_cost_usd": 0.0,
-      "trace_id": "lf-tr-1de585a3b47d4d85",
+      "trace_id": "lf-tr-d192743eef5b448f",
       "span_count": 4,
       "failures": []
     },
@@ -557,10 +557,10 @@
         "answer_relevance": 1.0,
         "overall_triad_score": 0.9933
       },
-      "latency_ms": 3.5,
+      "latency_ms": 2.77,
       "total_tokens": 254,
       "estimated_cost_usd": 7.05e-05,
-      "trace_id": "lf-tr-5c725004a2b845cb",
+      "trace_id": "lf-tr-12a3f0f566644d64",
       "span_count": 7,
       "failures": []
     },
@@ -579,10 +579,10 @@
         "answer_relevance": 1.0,
         "overall_triad_score": 0.9403
       },
-      "latency_ms": 2.39,
+      "latency_ms": 3.21,
       "total_tokens": 208,
       "estimated_cost_usd": 6.72e-05,
-      "trace_id": "lf-tr-150c23d139284d4c",
+      "trace_id": "lf-tr-3a1262836dbd477a",
       "span_count": 7,
       "failures": []
     },
@@ -601,10 +601,10 @@
         "answer_relevance": 1.0,
         "overall_triad_score": 1.0
       },
-      "latency_ms": 3.26,
+      "latency_ms": 1.7,
       "total_tokens": 158,
       "estimated_cost_usd": 6.105e-05,
-      "trace_id": "lf-tr-367584d9ebc44b0c",
+      "trace_id": "lf-tr-04892f829a8340ef",
       "span_count": 7,
       "failures": []
     },
@@ -623,10 +623,10 @@
         "answer_relevance": 1.0,
         "overall_triad_score": 0.9695
       },
-      "latency_ms": 2.66,
+      "latency_ms": 2.26,
       "total_tokens": 79,
       "estimated_cost_usd": 3.615e-05,
-      "trace_id": "lf-tr-15d21c3fa0cd450c",
+      "trace_id": "lf-tr-b72470d30a114ecb",
       "span_count": 7,
       "failures": []
     },
@@ -645,10 +645,10 @@
         "answer_relevance": 1.0,
         "overall_triad_score": 1.0
       },
-      "latency_ms": 30.9,
+      "latency_ms": 41.46,
       "total_tokens": 69,
       "estimated_cost_usd": 3.24e-05,
-      "trace_id": "lf-tr-4e794e49f8574133",
+      "trace_id": "lf-tr-4d1e0940107e403c",
       "span_count": 6,
       "failures": []
     },
@@ -667,10 +667,10 @@
         "answer_relevance": 1.0,
         "overall_triad_score": 1.0
       },
-      "latency_ms": 30.02,
+      "latency_ms": 25.87,
       "total_tokens": 107,
       "estimated_cost_usd": 5.475e-05,
-      "trace_id": "lf-tr-a02a4fa0ba234162",
+      "trace_id": "lf-tr-fa545b44d3a244dd",
       "span_count": 6,
       "failures": []
     },
@@ -689,10 +689,10 @@
         "answer_relevance": 1.0,
         "overall_triad_score": 1.0
       },
-      "latency_ms": 31.36,
+      "latency_ms": 27.49,
       "total_tokens": 125,
       "estimated_cost_usd": 6.555e-05,
-      "trace_id": "lf-tr-d821248e449d4450",
+      "trace_id": "lf-tr-5c51b40c9ee24acc",
       "span_count": 6,
       "failures": []
     },
@@ -711,10 +711,10 @@
         "answer_relevance": 1.0,
         "overall_triad_score": 1.0
       },
-      "latency_ms": 96.18,
+      "latency_ms": 108.03,
       "total_tokens": 70,
       "estimated_cost_usd": 0.0005425,
-      "trace_id": "lf-tr-2936b4fae9474394",
+      "trace_id": "lf-tr-7e74ce607a744b70",
       "span_count": 6,
       "failures": []
     }

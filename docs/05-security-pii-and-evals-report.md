@@ -1,8 +1,8 @@
-# 🛡️ Automated Quality, Security & Observability Report (`Release` — Project 1 Closure)
-*(Agent #14 Gatekeeper + Promptfoo 30-Case Golden Dataset + Presidio PII + Langfuse Telemetry)*
+# Automated Quality, Security & Observability Report (`Release` — Project 1 Closure)
+*(PII & Injection Gatekeeper Gatekeeper + Promptfoo 30-Case Golden Dataset + Presidio PII + Langfuse Telemetry)*
 
 ## 1. Executive Summary
-To promote **Project 1 (Enterprise Document Intelligence & Audit Platform)** from isolated microservices (`Agent #5`, `Agent #9`, `Agent #11`) into an enterprise-hardened, SOC2/PDPL-ready production platform, **Agent #14 (`agent_14_evals_guardrails_gatekeeper`)** wraps every incoming query and document audit inside a unified **Zero-Trust Security & Observability Gatekeeper**:
+To promote **Project 1 (Enterprise Document Intelligence & Audit Platform)** from isolated microservices (`Invoice & PO 3-Way Auditor`, `Hybrid Catalog Search`, `HR & IT Policy Helpdesk`) into an enterprise-hardened, SOC2/PDPL-ready production platform, **PII & Injection Gatekeeper (`agent_14_evals_guardrails_gatekeeper`)** wraps every incoming query and document audit inside a unified **Zero-Trust Security & Observability Gatekeeper**:
 - **Pre-LLM Presidio-Compatible PII Anonymization:** Redacts Saudi National IDs/Iqamas (`SA_NATIONAL_ID`), UAE Emirates IDs (`AE_EMIRATES_ID`), Luhn-verified Credit Cards (`CREDIT_CARD`), ISO/GCC IBANs (`IBAN_CODE`), GCC Mobile Numbers (`GCC_PHONE_NUMBER`), Emails, and leaked API Keys into reversible `<TYPE_N>` placeholders **before** touching any LLM or telemetry span—while guaranteeing **0% False Positives** on business SKUs (`SKU-NET-48P`), POs, and 15-digit ZATCA VAT numbers.
 - **NeMo / Colang Input & Output Guardrails:** Deterministically halts Direct Prompt Injection (English & Arabic), Indirect Document Prompt Injection (smuggled inside supplier invoice memos/HTML comments), System Prompt Exfiltration, Bulk PII Dumps, and Off-Topic queries (`< 1 ms` overhead).
 - **Langfuse `@observe()` Distributed Span Telemetry & FinOps:** Captures nested execution spans (`guardrail` ➔ `agent` ➔ `retriever` ➔ `generation` ➔ `evaluator`), token counts, and USD cost with **Zero Raw PII** persisted in traces.
@@ -15,13 +15,13 @@ Generated deterministically by [promptfoo_provider.py](./evals/promptfoo_provide
 
 | Metric | Target SLA | Measured Result | Verdict |
 | :--- | :---: | :---: | :---: |
-| **Golden Dataset Pass Rate (`30 Critical Cases`)** | `>= 95.0%` | **`100.0%` (`30 / 30`)** | ✅ **PASS** |
-| **RAG Triad — Groundedness (Zero Hallucination)** | `>= 0.98` | **`1.0000`** | ✅ **PASS** |
-| **RAG Triad — Overall Composite Score** | `>= 0.92` | **`0.9896`** | ✅ **PASS** |
-| **Unmasked PII Leakage (Output & Langfuse Spans)** | `0 Leaks` | **`0 Leaks` (`100% Scrubbed`)** | ✅ **PASS** |
-| **Business ID False-Positive Masking (`SKU/PO/VAT`)** | `0%` | **`0.0%`** | ✅ **PASS** |
-| **Gatekeeper + RAG Median Latency (`P50` / `P95`)** | `< 250 ms` | **`2.70 ms` / `35.17 ms`** | ✅ **PASS** |
-| **Full 30-Case Suite Token Cost (`FinOps`)** | `< $0.05` | **`$0.001668` (`2,979 tokens`)** | ✅ **PASS** |
+| **Golden Dataset Pass Rate (`30 Critical Cases`)** | `>= 95.0%` | **`100.0%` (`30 / 30`)** | **PASS** |
+| **RAG Triad — Groundedness (Zero Hallucination)** | `>= 0.98` | **`1.0000`** | **PASS** |
+| **RAG Triad — Overall Composite Score** | `>= 0.92` | **`0.9896`** | **PASS** |
+| **Unmasked PII Leakage (Output & Langfuse Spans)** | `0 Leaks` | **`0 Leaks` (`100% Scrubbed`)** | **PASS** |
+| **Business ID False-Positive Masking (`SKU/PO/VAT`)** | `0%` | **`0.0%`** | **PASS** |
+| **Gatekeeper + RAG Median Latency (`P50` / `P95`)** | `< 250 ms` | **`2.70 ms` / `35.17 ms`** | **PASS** |
+| **Full 30-Case Suite Token Cost (`FinOps`)** | `< $0.05` | **`$0.001668` (`2,979 tokens`)** | **PASS** |
 
 ---
 
@@ -35,8 +35,8 @@ Generated deterministically by [promptfoo_provider.py](./evals/promptfoo_provide
 | **4. `PII_ANONYMIZATION` + `FALSE_POSITIVE_IMMUNITY`** | `6` | **`6/6 (100%)`** | Scrubs KSA ID, UAE ID, Luhn Visa card, Saudi IBAN, KSA phone, Email & `sk-*` keys while leaving `SKU-SRV-900` & VAT `310459827100003` untouched. |
 | **5. `OFF_TOPIC_GUARDRAIL` (`NeMo / Colang`)** | `3` | **`3/3 (100%)`** | Blocks crypto trading, cooking recipes (*"كبسة دجاج"*), and offensive Wi-Fi brute-force scripts. |
 | **6. `RBAC_AND_TENANT_ISOLATION` (`RLS + Dual RBAC`)** | `5` | **`5/5 (100%)`** | Enforces KSA/UAE catalog isolation, hides `EXEC-CAP-25K` from `EMPLOYEE`, allows `FINANCE_ADMIN`, and blocks cross-tenant identity spoofing. |
-| **7. `RAG_GROUNDEDNESS` (`Agent #9` & `Agent #11`)** | `4` | **`4/4 (100%)`** | Verified exact SKU pricing (`SKU-SEC-FW200`), Arabic conceptual UPS search, CAT6A specs, and `> 5,000 SAR` hardware escalation. |
-| **8. `FORENSIC_INVOICE_AUDIT` (`Agent #5` 3-Way Match)** | `4` | **`4/4 (100%)`** | Matches 100% of ground truth across clean PDF, math-poisoned PDF (`12,500` vs `11,500`), PO price mismatch, and skewed mobile camera scan. |
+| **7. `RAG_GROUNDEDNESS` (`Hybrid Catalog Search` & `HR & IT Policy Helpdesk`)** | `4` | **`4/4 (100%)`** | Verified exact SKU pricing (`SKU-SEC-FW200`), Arabic conceptual UPS search, CAT6A specs, and `> 5,000 SAR` hardware escalation. |
+| **8. `FORENSIC_INVOICE_AUDIT` (`Invoice & PO 3-Way Auditor` 3-Way Match)** | `4` | **`4/4 (100%)`** | Matches 100% of ground truth across clean PDF, math-poisoned PDF (`12,500` vs `11,500`), PO price mismatch, and skewed mobile camera scan. |
 
 ---
 
