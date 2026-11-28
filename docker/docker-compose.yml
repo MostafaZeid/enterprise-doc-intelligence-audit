@@ -1,0 +1,9 @@
+services:
+  audit-ai:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+    ports:
+      - '8011:8011'
+    env_file:
+      - ../.env

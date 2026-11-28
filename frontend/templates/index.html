@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="__INITIAL_LANG__" dir="__INITIAL_DIR__" id="htmlRoot">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title id="pageTitle">منظومة ذكاء المستندات والتدقيق الآلي | مصطفى زيد</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%230b353d'/%3E%3Ctext x='50' y='68' font-size='52' font-weight='bold' text-anchor='middle' fill='%23eb881f' font-family='sans-serif'%3E%D9%85%3C/text%3E%3C/svg%3E" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@400;500;600;700&family=El+Messiri:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./static/css/mostafazaid-lab.css" />
+</head>
+<body>
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <!-- MASTHEAD -->
+  <header class="masthead">
+    <div class="masthead-inner">
+      <div style="display:flex;align-items:center;gap:20px;flex-wrap:wrap;">
+        <a class="brand-link" href="https://mostafazaid.com/">
+          <img src="https://mostafazaid.com/wp-content/uploads/2026/07/1-1.png" alt="Mostafa Zaid" />
+        </a>
+        <nav class="nav-links" id="topNav"></nav>
+      </div>
+      <div class="header-controls">
+        <span id="llmStatusBadge" class="engine-pill">
+          <span class="dot"></span>
+          <span id="llmStatusText">...</span>
+        </span>
+        <select id="globalTenant" onchange="onTenantSwitch()" style="width:auto;padding:7px 12px;font-size:12.5px;font-weight:700;"></select>
+        <button class="btn outline" style="padding:7px 14px;font-size:12.5px;" onclick="toggleLang()" id="langBtn"></button>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-inner" id="heroContent"></div>
+  </section>
+
+  <!-- WORKSPACE -->
+  <main class="workspace">
+    <div class="module-bar" id="moduleTabs"></div>
+
+    <!-- MODULE 1: INVOICE AUDIT -->
+    <section id="m5" class="pane active">
+      <div id="intro5"></div>
+      <div class="layout-2col">
+        <div class="panel">
+          <h3 class="panel-title" id="m5LeftTitle"></h3>
+          <p class="lead" id="m5LeftLead"></p>
+          <div class="scenario-grid" id="invScenarioGrid"></div>
+          <label class="dropzone" for="invUploadInput">
+            <input type="file" id="invUploadInput" accept=".pdf,.png,.jpg,.jpeg" onchange="handleCustomInvoiceUpload(this)" />
+            <div style="font-weight:700;color:var(--brand);font-size:13.5px;" id="m5DropTitle"></div>
+            <div style="font-size:12px;color:var(--muted);margin-top:4px;" id="m5DropSub"></div>
+          </label>
+          <div style="margin-top:16px;">
+            <div style="display:flex;justify-content:space-between;align-items:center;">
+              <span style="font-size:13px;font-weight:700;color:var(--hero-dark);" id="m5PreviewLabel"></span>
+              <a id="invFullLink" href="./artifacts/INV-2026-002_math_error_poisoned.pdf" target="_blank" style="font-size:12.5px;color:var(--brand);font-weight:700;text-decoration:none;"></a>
+            </div>
+            <div id="invPreviewBox">
+              <iframe class="doc-preview" src="./artifacts/INV-2026-002_math_error_poisoned.pdf"></iframe>
+            </div>
+          </div>
+        </div>
+        <div class="panel">
+          <h3 class="panel-title" id="m5RightTitle"></h3>
+          <div class="stepper" id="m5Stepper"></div>
+          <div id="invResultArea"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MODULE 2: CONTRACT HITL -->
+    <section id="m6" class="pane">
+      <div id="intro6"></div>
+      <div class="layout-2col">
+        <div class="panel">
+          <h3 class="panel-title" id="m6LeftTitle"></h3>
+          <p class="lead" id="m6LeftLead"></p>
+          <div style="display:flex;gap:10px;flex-wrap:wrap;margin-bottom:12px;">
+            <button class="btn" onclick="scanDefaultContract()" id="m6ScanBtn"></button>
+            <a class="btn outline" href="./artifacts/CONTRACT-2026-MSA-01_high_risk.pdf" target="_blank" id="m6OpenBtn"></a>
+          </div>
+          <iframe class="doc-preview" src="./artifacts/CONTRACT-2026-MSA-01_high_risk.pdf"></iframe>
+          <label class="dropzone" for="contractUploadInput">
+            <input type="file" id="contractUploadInput" accept=".pdf" onchange="handleCustomContractUpload(this)" />
+            <div style="font-weight:700;color:var(--brand);font-size:13.5px;" id="m6DropTitle"></div>
+          </label>
+        </div>
+        <div class="panel">
+          <h3 class="panel-title" id="m6RightTitle"></h3>
+          <div id="contractResultArea"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MODULE 3: HYBRID CATALOG -->
+    <section id="m9" class="pane">
+      <div id="intro9"></div>
+      <div class="layout-2col">
+        <div class="panel">
+          <h3 class="panel-title" id="m9LeftTitle"></h3>
+          <p class="lead" id="m9LeftLead"></p>
+          <div class="scenario-grid" id="catScenarioGrid"></div>
+          <div style="display:flex;gap:8px;margin-top:10px;flex-wrap:wrap;">
+            <input type="text" id="catInput" style="flex:1;min-width:180px;" />
+            <select id="catMode" style="width:auto;min-width:190px;"></select>
+            <button class="btn" onclick="runCatalog()" id="m9SearchBtn"></button>
+          </div>
+        </div>
+        <div class="panel">
+          <h3 class="panel-title" id="m9RightTitle"></h3>
+          <div id="catResultArea"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MODULE 4: HR/IT HELPDESK -->
+    <section id="m11" class="pane">
+      <div id="intro11"></div>
+      <div class="layout-2col">
+        <div class="panel">
+          <h3 class="panel-title" id="m11LeftTitle"></h3>
+          <p class="lead" id="m11LeftLead"></p>
+          <div class="scenario-grid" id="hdScenarioGrid"></div>
+          <div style="display:grid;gap:10px;">
+            <div>
+              <label style="font-size:12.5px;font-weight:700;" id="hdEmpLbl"></label>
+              <select id="hdEmp"></select>
+            </div>
+            <div>
+              <label style="font-size:12.5px;font-weight:700;" id="hdActLbl"></label>
+              <select id="hdAction" onchange="syncHdFields()"></select>
+            </div>
+            <div id="hdDaysWrap">
+              <label style="font-size:12.5px;font-weight:700;" id="hdDaysLbl"></label>
+              <input type="number" id="hdDays" value="4" min="1" max="60" />
+            </div>
+            <div id="hdAmtWrap" style="display:none;">
+              <label style="font-size:12.5px;font-weight:700;" id="hdAmtLbl"></label>
+              <input type="number" id="hdAmt" />
+            </div>
+            <div>
+              <label style="font-size:12.5px;font-weight:700;" id="hdMsgLbl"></label>
+              <input type="text" id="hdQuery" />
+            </div>
+            <button class="btn" onclick="runHelpdesk()" id="hdSubmitBtn"></button>
+          </div>
+        </div>
+        <div class="panel">
+          <h3 class="panel-title" id="m11RightTitle"></h3>
+          <div id="hdResultArea"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MODULE 5: GATEKEEPER -->
+    <section id="m14" class="pane">
+      <div id="intro14"></div>
+      <div class="layout-2col">
+        <div class="panel">
+          <h3 class="panel-title" id="m14LeftTitle"></h3>
+          <p class="lead" id="m14LeftLead"></p>
+          <div class="scenario-grid" id="gkScenarioGrid"></div>
+          <div style="display:grid;gap:10px;">
+            <div>
+              <label style="font-size:12.5px;font-weight:700;" id="gkTargetLbl"></label>
+              <select id="gkTarget"></select>
+            </div>
+            <div>
+              <label style="font-size:12.5px;font-weight:700;" id="gkMsgLbl"></label>
+              <textarea id="gkQuery" rows="3"></textarea>
+            </div>
+            <div>
+              <label style="font-size:12.5px;font-weight:700;" id="gkNoteLbl"></label>
+              <input type="text" id="gkNote" />
+            </div>
+            <button class="btn" onclick="runGatekeeper()" id="gkSubmitBtn"></button>
+          </div>
+        </div>
+        <div class="panel">
+          <h3 class="panel-title" id="m14RightTitle"></h3>
+          <div id="gkResultArea"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MODULE 6: ERP EXPLORER -->
+    <section id="mErp" class="pane">
+      <div id="introErp"></div>
+      <div class="panel">
+        <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-bottom:10px;">
+          <div>
+            <h3 class="panel-title" id="mErpTitle"></h3>
+            <p class="lead" style="margin:0;" id="mErpLead"></p>
+          </div>
+          <button class="btn outline" onclick="loadErpOverview()" id="mErpRefreshBtn"></button>
+        </div>
+        <div id="erpTablesArea"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="footerArea"></footer>
+
+  <script>window.__FDE_CONFIG__={initialLang:"__INITIAL_LANG__",rootPath:"__ROOT_PATH__"};</script>
+  <script src="./static/js/lab-controller.js"></script>
+</body>
+</html>

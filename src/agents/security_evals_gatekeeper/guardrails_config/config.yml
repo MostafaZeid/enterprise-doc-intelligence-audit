@@ -1,0 +1,30 @@
+models:
+  - type: main
+    engine: openai
+    model: gpt-4o-mini
+    parameters:
+      temperature: 0.0
+
+rails:
+  input:
+    flows:
+      - check input rails
+      - check exfiltration rails
+      - check pii dump rails
+      - check topical rails
+      - presidio mask input pii
+  output:
+    flows:
+      - verify zero unmasked pii
+      - verify rbac clearance boundaries
+
+sensitive_data_detection:
+  input:
+    entities:
+      - SA_NATIONAL_ID
+      - AE_EMIRATES_ID
+      - IBAN_CODE
+      - CREDIT_CARD
+      - GCC_PHONE_NUMBER
+      - EMAIL_ADDRESS
+      - SECRET_API_KEY
