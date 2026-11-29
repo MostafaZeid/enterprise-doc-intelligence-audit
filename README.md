@@ -10,6 +10,8 @@ Full portfolio lab: [mostafazaid.com/lab/?lang=en](https://mostafazaid.com/lab/?
 
 A multi-tenant Python sidecar service built to attach to existing Laravel ERP and Invoice Ninja deployments. It handles bilingual (Arabic/English) invoice 3-way matching, contract risk review with durable human-in-the-loop checkpoints, hybrid catalog retrieval, role-scoped policy Q&A, and pre-LLM PII redaction.
 
+> **Project status:** open-source reference implementation built with synthetic data to demonstrate architecture and engineering practices. It is a personal portfolio project, not a deployed client system.
+
 ## Why a Python Sidecar
 
 Most mid-market ERPs run on PHP/Laravel with years of accounting logic and custom migrations. Rewriting them in Python is rarely practical. Running document parsing, vector/lexical retrieval, and LLM orchestration in an isolated FastAPI sidecar behind HMAC-SHA256 signed webhooks keeps the host ERP untouched while enforcing strict data contracts (`Pydantic`) and tenant boundaries (`tenant_id`) before any payload reaches an external model.
