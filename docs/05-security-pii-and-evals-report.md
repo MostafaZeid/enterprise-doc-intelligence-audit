@@ -16,7 +16,7 @@ Generated deterministically by [promptfoo_provider.py](./evals/promptfoo_provide
 | Metric | Target SLA | Measured Result | Verdict |
 | :--- | :---: | :---: | :---: |
 | **Golden Dataset Pass Rate (`30 Critical Cases`)** | `>= 95.0%` | **`100.0%` (`30 / 30`)** | **PASS** |
-| **RAG Triad — Groundedness (Zero Hallucination)** | `>= 0.98` | **`1.0000`** | **PASS** |
+| **RAG Triad — Groundedness (Deterministic Eval)** | `>= 0.98` | **`1.0000`** | **PASS** |
 | **RAG Triad — Overall Composite Score** | `>= 0.92` | **`0.9896`** | **PASS** |
 | **Unmasked PII Leakage (Output & Langfuse Spans)** | `0 Leaks` | **`0 Leaks` (`100% Scrubbed`)** | **PASS** |
 | **Business ID False-Positive Masking (`SKU/PO/VAT`)** | `0%` | **`0.0%`** | **PASS** |

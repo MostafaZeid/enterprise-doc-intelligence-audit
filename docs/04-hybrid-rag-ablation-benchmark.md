@@ -17,7 +17,7 @@ Evaluated via `evaluate_catalog_strategies()` in [test_release_hybrid_rag_rbac.p
 | **1. `DENSE_ONLY` (Pure Vector Cosine)** | `70.0%` | `0.8033` | `25.0%` *(Fails exact serials)* | **`100.0%`** | Dense encoders compress rare alphanumeric IDs (`SKU-NET-48P` vs `SKU-SEC-FW200`), missing 3/4 exact SKU queries. |
 | **2. `LEXICAL_ONLY` (BM25 / FTS)** | `90.0%` | `0.9000` | **`100.0%`** | `50.0%` *(Polysemous Arabic trap)* | Word *"حماية"* in *"بطارية حماية من انقطاع الكهرباء"* falsely boosts *"جدار حماية"* (`Firewall`) above `UPS`. |
 | **3. `HYBRID_RRF` (`k = 60`, Unreranked)** | `70.0%` | `0.8333` | `50.0%` | `50.0%` | Rank fusion brings every true answer into Top-2/Top-3 (`MRR 0.8333 > Dense 0.8033`), preparing the candidate pool for the reranker. |
-| **4. `HYBRID_RRF_RERANK` (Production Default)** | **`100.0%`** | **`1.0000`** | **`100.0%`** | **`100.0%`** | Cross-Encoder joint `(query, chunk)` verification locks exact SKUs, wattage/port specs (`740W`, `305m`, `64GB`), and conceptual matches into Rank `#1`. |
+| **4. `HYBRID_RRF_RERANK` (Default Configuration)** | **`100.0%`** | **`1.0000`** | **`100.0%`** | **`100.0%`** | Cross-Encoder joint `(query, chunk)` verification locks exact SKUs, wattage/port specs (`740W`, `305m`, `64GB`), and conceptual matches into Rank `#1`. |
 
 ---
 
